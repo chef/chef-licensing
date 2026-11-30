@@ -52,7 +52,7 @@ steps:
           host_os: windows
           shell: ["powershell", "-Command"]
           image: rubydistros/windows-2019:3.4
-  - label: run-go-tests-1.22.4-ubuntu
+  - label: run-go-tests-1.25-ubuntu
     commands:
       - cd /workdir/components/go
       # - go get .
@@ -61,4 +61,4 @@ steps:
     expeditor:
       executor:
         docker:
-          image: golang:1.22-bullseye
+          image: golang:1.25-bookworm
